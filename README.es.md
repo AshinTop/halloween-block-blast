@@ -4,7 +4,7 @@
 
 🍬 Una bruja trae dulces de formas extrañas y un caldero espera tu mejor idea. **Witch’s Candy Blocks** es un puzzle de Halloween sobre hacer espacio en un tablero de 8×8. Encaja las piezas, completa filas y columnas, y convierte cada limpieza en un poco de magia de medianoche.
 
-**[Jugar ahora](https://halloween-block-blast.crazy3d.org/)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-block-blast)
+**[Jugar ahora](https://crazy3d.org/halloween-block-blast)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-block-blast)
 
 El README está disponible en cinco idiomas. La **interfaz del juego solo ofrece inglés y chino simplificado**.
 
@@ -88,6 +88,8 @@ npm test
 
 Las pruebas verifican colocaciones rechazadas, cruces simultáneos, reposición de la bandeja, finales, generación determinista, las cinco soluciones y los datos Classic guardados. No requieren compilar ni instalar dependencias.
 
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-block-blast). Para incrustar el juego, utiliza la URL directa `https://halloween-block-blast.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+
 ```html
 <iframe src="https://halloween-block-blast.crazy3d.org/?embed=1"
   title="Witch’s Candy Blocks"
@@ -101,10 +103,10 @@ Consulta [EMBEDDING.md](EMBEDDING.md) para tamaño, almacenamiento, foco y permi
 
 ## Más pequeñas aventuras de Halloween
 
-- **[Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-potion-match) — Intercambia ingredientes, provoca cascadas y enciende velas.
-- **[Pumpkin 2048](https://halloween-2048.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-2048) — Combina calabazas numeradas y resuelve pruebas con casillas objetivo.
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-tripeaks) — Encadena cartas de valores consecutivos en ocho rescates.
-- **[Haunted Hearts](https://halloween-love-game.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-love-game) — Ayuda a dos fantasmas a compartir puertas, caminos y una linterna.
+- **[Witch’s Potion Match](https://crazy3d.org/halloween-potion-match)** · [Código](https://github.com/AshinTop/halloween-potion-match) — Intercambia ingredientes, provoca cascadas y enciende velas.
+- **[Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048)** · [Código](https://github.com/AshinTop/halloween-2048) — Combina calabazas numeradas y resuelve pruebas con casillas objetivo.
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [Código](https://github.com/AshinTop/halloween-tripeaks) — Encadena cartas de valores consecutivos en ocho rescates.
+- **[Haunted Hearts](https://crazy3d.org/halloween-love-game)** · [Código](https://github.com/AshinTop/halloween-love-game) — Ayuda a dos fantasmas a compartir puertas, caminos y una linterna.
 
 ## Créditos y apoyo
 

@@ -4,7 +4,7 @@
 
 🍬 女巫端来一盘奇形怪状的糖果，坩埚等着你的好点子。**Witch’s Candy Blocks** 在 8×8 棋盘上玩“给下一块留空间”：摆放糖果、填满整行整列，让每次消除都酿成一点午夜魔法。
 
-**[立即试玩](https://halloween-block-blast.crazy3d.org/)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-block-blast)
+**[立即试玩](https://crazy3d.org/halloween-block-blast)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-block-blast)
 
 README 提供五种语言版本。**游戏界面目前仅支持英语和简体中文**；文档翻译不代表新增了对应界面语言。
 
@@ -88,6 +88,8 @@ npm test
 
 Node 检查覆盖非法落位、交叉行列同时清除、托盘补充时机、结束状态、确定性生成、五份订单完整解法和经典存档验证。无需安装依赖或构建。
 
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-block-blast)。嵌入时使用游戏直连地址 `https://halloween-block-blast.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+
 ```html
 <iframe src="https://halloween-block-blast.crazy3d.org/?embed=1"
   title="Witch’s Candy Blocks"
@@ -101,10 +103,10 @@ Node 检查覆盖非法落位、交叉行列同时清除、托盘补充时机、
 
 ## 继续逛逛万圣节小游戏集
 
-- **[Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-potion-match) — 交换魔药原料，触发连锁并点亮烛火。
-- **[Pumpkin 2048](https://halloween-2048.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-2048) — 合成南瓜数字，挑战指定落点的灯笼试炼。
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-tripeaks) — 串连相邻点数纸牌，挑战八个营救牌局。
-- **[Haunted Hearts](https://halloween-love-game.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-love-game) — 帮助两只幽灵开门、让路，并分享一盏灯。
+- **[Witch’s Potion Match](https://crazy3d.org/halloween-potion-match)** · [源码](https://github.com/AshinTop/halloween-potion-match) — 交换魔药原料，触发连锁并点亮烛火。
+- **[Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048)** · [源码](https://github.com/AshinTop/halloween-2048) — 合成南瓜数字，挑战指定落点的灯笼试炼。
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [源码](https://github.com/AshinTop/halloween-tripeaks) — 串连相邻点数纸牌，挑战八个营救牌局。
+- **[Haunted Hearts](https://crazy3d.org/halloween-love-game)** · [源码](https://github.com/AshinTop/halloween-love-game) — 帮助两只幽灵开门、让路，并分享一盏灯。
 
 ## 创作说明与支持
 

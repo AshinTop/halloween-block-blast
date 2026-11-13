@@ -4,7 +4,7 @@
 
 🍬 魔女が持ってきたのは、ちょっと変わった形のお菓子。**Witch’s Candy Blocks** は 8×8 の盤面で「次のピースの居場所」を考えるハロウィンパズルです。形をはめ、縦横の列をそろえ、消したお菓子を真夜中の魔法へ変えていきましょう。
 
-**[ブラウザーで遊ぶ](https://halloween-block-blast.crazy3d.org/)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-block-blast)
+**[ブラウザーで遊ぶ](https://crazy3d.org/halloween-block-blast)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-block-blast)
 
 README は5言語に対応しています。**ゲーム内の表示は現在、英語と簡体字中国語のみ**で、文書の翻訳は画面の言語を変更しません。
 
@@ -88,6 +88,8 @@ npm test
 
 テストでは無効な配置、縦横の同時消去、トレイ補充、終了状態、決定的な生成、5つの完全解法、Classic の保存検証を確認します。ビルドや依存パッケージの導入は不要です。
 
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-block-blast)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-block-blast.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+
 ```html
 <iframe src="https://halloween-block-blast.crazy3d.org/?embed=1"
   title="Witch’s Candy Blocks"
@@ -101,10 +103,10 @@ npm test
 
 ## ほかのハロウィンゲームもどうぞ
 
-- **[Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-potion-match) — 材料を交換して連鎖を起こし、レシピのろうそくを灯す。
-- **[Pumpkin 2048](https://halloween-2048.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-2048) — 数字のかぼちゃを合成し、指定位置を目指す試練に挑戦。
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-tripeaks) — 隣り合う数字のカードをつなぎ、8つの救出問題を解く。
-- **[Haunted Hearts](https://halloween-love-game.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-love-game) — 2匹のおばけが扉、通路、ランタンを分け合う協力パズル。
+- **[Witch’s Potion Match](https://crazy3d.org/halloween-potion-match)** · [ソース](https://github.com/AshinTop/halloween-potion-match) — 材料を交換して連鎖を起こし、レシピのろうそくを灯す。
+- **[Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048)** · [ソース](https://github.com/AshinTop/halloween-2048) — 数字のかぼちゃを合成し、指定位置を目指す試練に挑戦。
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [ソース](https://github.com/AshinTop/halloween-tripeaks) — 隣り合う数字のカードをつなぎ、8つの救出問題を解く。
+- **[Haunted Hearts](https://crazy3d.org/halloween-love-game)** · [ソース](https://github.com/AshinTop/halloween-love-game) — 2匹のおばけが扉、通路、ランタンを分け合う協力パズル。
 
 ## 制作と応援
 
