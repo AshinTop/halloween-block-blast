@@ -44,7 +44,7 @@ README は5言語に対応しています。**ゲーム内の表示は現在、�
 
 ## 記録とチャレンジの共有
 
-保存が許可されていれば、Classic の途中盤面、最高スコア、完了した注文、言語と音の設定を残します。端末間同期はありません。[注文3](https://halloween-block-blast.crazy3d.org/#order=3)から固定問題を直接開け、1〜5 の値でほかを選べます。共有は実際のスコアや注文結果とリンクで、リプレイや盤面をサーバーへ送る機能ではありません。コピーできないときは文字を表示します。
+保存が許可されていれば、Classic の途中盤面、最高スコア、完了した注文、言語と音の設定を残します。端末間同期はありません。[注文3](https://crazy3d.org/embed/halloween-block-blast/#order=3)から固定問題を直接開け、1〜5 の値でほかを選べます。共有は実際のスコアや注文結果とリンクで、リプレイや盤面をサーバーへ送る機能ではありません。コピーできないときは文字を表示します。
 
 ## 画面と紹介動画
 
@@ -52,7 +52,7 @@ README は5言語に対応しています。**ゲーム内の表示は現在、�
 
 実際のゲームを小さなブラウザー iframe で撮影した画面です。小窓の配置を示すもので、実機スマートフォンの検証ではありません。
 
-[動画プレーヤーと説明文](https://halloween-block-blast.crazy3d.org/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
+[動画プレーヤーと説明文](https://crazy3d.org/embed/halloween-block-blast/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
 
 **24秒の無音紹介動画**は、実際のスクリーンショットと字幕を組み合わせています。連続プレイの録画や効果音の試聴ではなく、画面と遊び方の紹介です。
 
@@ -88,10 +88,10 @@ npm test
 
 テストでは無効な配置、縦横の同時消去、トレイ補充、終了状態、決定的な生成、5つの完全解法、Classic の保存検証を確認します。ビルドや依存パッケージの導入は不要です。
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-block-blast)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-block-blast.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-block-blast)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-block-blast/?embed=1` を使用してください。
 
 ```html
-<iframe src="https://halloween-block-blast.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-block-blast/?embed=1"
   title="Witch’s Candy Blocks"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

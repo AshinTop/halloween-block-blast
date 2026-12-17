@@ -44,7 +44,7 @@ Look at all three pieces before spending the largest open area. A tempting small
 
 ## Progress and challenge links
 
-When storage is available, the browser retains unfinished Classic progress, the best score, completed orders, language, and sound preference. Records do not synchronize across devices. A link such as [Potion Order 3](https://halloween-block-blast.crazy3d.org/#order=3) opens that fixed challenge; values 1–5 select the others. Sharing copies actual score or order-result text and a link, not a replay or an uploaded board. If copying is blocked, the text remains available manually.
+When storage is available, the browser retains unfinished Classic progress, the best score, completed orders, language, and sound preference. Records do not synchronize across devices. A link such as [Potion Order 3](https://crazy3d.org/embed/halloween-block-blast/#order=3) opens that fixed challenge; values 1–5 select the others. Sharing copies actual score or order-result text and a link, not a replay or an uploaded board. If copying is blocked, the text remains available manually.
 
 ## Screenshots and video
 
@@ -52,7 +52,7 @@ When storage is available, the browser retains unfinished Classic progress, the 
 
 Actual game screenshot from a compact browser iframe; this demonstrates the small-window layout, not a physical-phone test.
 
-[Video player and transcript](https://halloween-block-blast.crazy3d.org/intro.html) · [Download the MP4](docs/media/intro.mp4)
+[Video player and transcript](https://crazy3d.org/embed/halloween-block-blast/intro.html) · [Download the MP4](docs/media/intro.mp4)
 
 The **24-second silent introduction** combines actual screenshots and captions. It is a visual tour, not continuous gameplay footage or an audio demonstration.
 
@@ -88,10 +88,10 @@ npm test
 
 Built-in Node tests cover rejected placements, simultaneous crossing clears, tray refill timing, terminal states, deterministic generation, all five order solutions, and saved Classic data. No dependency installation or build is needed.
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-block-blast). For embedding, use the direct game URL `https://halloween-block-blast.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-block-blast). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-block-blast/?embed=1`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-block-blast.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-block-blast/?embed=1"
   title="Witch’s Candy Blocks"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

@@ -44,7 +44,7 @@ Observe as três formas antes de ocupar a maior área vazia. Uma limpeza pequena
 
 ## Progresso e links de desafios
 
-Quando permitido, o navegador guarda a partida Classic incompleta, o recorde, os pedidos terminados e as preferências. Não existe sincronização entre dispositivos. O [pedido 3](https://halloween-block-blast.crazy3d.org/#order=3) abre aquele desafio fixo; valores de 1 a 5 escolhem os outros. Compartilhar copia o resultado real e um link, não uma gravação ou tabuleiro enviado a um servidor. Se a cópia for bloqueada, o texto fica disponível manualmente.
+Quando permitido, o navegador guarda a partida Classic incompleta, o recorde, os pedidos terminados e as preferências. Não existe sincronização entre dispositivos. O [pedido 3](https://crazy3d.org/embed/halloween-block-blast/#order=3) abre aquele desafio fixo; valores de 1 a 5 escolhem os outros. Compartilhar copia o resultado real e um link, não uma gravação ou tabuleiro enviado a um servidor. Se a cópia for bloqueada, o texto fica disponível manualmente.
 
 ## Capturas de tela e vídeo de apresentação
 
@@ -52,7 +52,7 @@ Quando permitido, o navegador guarda a partida Classic incompleta, o recorde, os
 
 Captura real em um iframe compacto. Ela mostra o layout em uma janela pequena, não um teste em celular físico.
 
-[Player de vídeo e transcrição](https://halloween-block-blast.crazy3d.org/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
+[Player de vídeo e transcrição](https://crazy3d.org/embed/halloween-block-blast/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
 
 A **apresentação de 24 segundos, sem áudio**, combina capturas reais e legendas. É um passeio visual, não uma partida gravada continuamente nem uma demonstração sonora.
 
@@ -88,10 +88,10 @@ npm test
 
 Os testes verificam colocações rejeitadas, cruzamentos simultâneos, renovação da bandeja, estados finais, geração determinística, as cinco soluções e os dados Classic salvos. Não exigem compilação nem instalação de dependências.
 
-Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-block-blast). Para incorporar o jogo, use o endereço direto `https://halloween-block-blast.crazy3d.org/?embed=1`, não a página da Crazy3D. O exemplo de iframe abaixo mantém o subdomínio do jogo.
+Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-block-blast). Para incorporar o jogo, use o endereço direto `https://crazy3d.org/embed/halloween-block-blast/?embed=1`, não a página da Crazy3D.
 
 ```html
-<iframe src="https://halloween-block-blast.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-block-blast/?embed=1"
   title="Witch’s Candy Blocks"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
