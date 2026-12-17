@@ -44,7 +44,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 ## 存档与挑战链接
 
-本地存储可用时，会保存未完成的经典局、最高分、已完成订单、语言和音效偏好；设备之间没有账号同步。[魔药订单 3](https://halloween-block-blast.crazy3d.org/#order=3)可直接打开对应固定挑战，参数 1–5 选择其他订单。分享的是实际得分或订单结果与链接，不是操作回放，也不上传棋盘。无法复制时会显示可手动选择的文字。
+本地存储可用时，会保存未完成的经典局、最高分、已完成订单、语言和音效偏好；设备之间没有账号同步。[魔药订单 3](https://crazy3d.org/embed/halloween-block-blast/#order=3)可直接打开对应固定挑战，参数 1–5 选择其他订单。分享的是实际得分或订单结果与链接，不是操作回放，也不上传棋盘。无法复制时会显示可手动选择的文字。
 
 ## 实机界面截图与视频介绍
 
@@ -52,7 +52,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 实际游戏在紧凑浏览器 iframe 中的截图，用于展示小窗口布局，不代表实体手机测试。
 
-[打开视频播放器与文字介绍](https://halloween-block-blast.crazy3d.org/intro.html) · [下载 MP4](docs/media/intro.mp4)
+[打开视频播放器与文字介绍](https://crazy3d.org/embed/halloween-block-blast/intro.html) · [下载 MP4](docs/media/intro.mp4)
 
 **24 秒无声介绍视频**由真实游戏截图与字幕编排而成，用于介绍画面与玩法，并非连续操作录像或音效演示。
 
@@ -88,10 +88,10 @@ npm test
 
 Node 检查覆盖非法落位、交叉行列同时清除、托盘补充时机、结束状态、确定性生成、五份订单完整解法和经典存档验证。无需安装依赖或构建。
 
-玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-block-blast)。嵌入时使用游戏直连地址 `https://halloween-block-blast.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-block-blast)。嵌入时使用游戏直连地址 `https://crazy3d.org/embed/halloween-block-blast/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；
 
 ```html
-<iframe src="https://halloween-block-blast.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-block-blast/?embed=1"
   title="Witch’s Candy Blocks"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
